@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ch.notizli/mcp",
+  "title": "Notizli",
+  "description": "Search meeting transcripts, read minutes and manage action items by client and project.",
+  "version": "1.0.0",
+  "websiteUrl": "https://notizli.ch/claude",
+  "repository": {
+    "url": "https://github.com/notizli/notizli-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://notizli.ch/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://notizli.ch/mcp"
+    }
+  ]
+}
