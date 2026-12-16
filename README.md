@@ -65,7 +65,7 @@ In Claude, go to **Customize → Connectors → Add custom connector**:
 ## Authentication, Security & Hosting
 
 * **Per-user OAuth 2.1 + PKCE:** No shared API keys. Each user signs in individually to Notizli and can disconnect access anytime from Claude or Notizli.
-* **No dynamic third-party registration:** Claude (`claude.ai`) and ChatGPT (`chatgpt.com`) each use a fixed pre-registered client restricted to their own redirect URI.
+* **No dynamic third-party registration:** Claude (`claude.ai`), ChatGPT (`chatgpt.com`), and Glama (`glama.ai`) each use a fixed pre-registered client restricted to their own HTTPS redirect URI.
 * **Database-level isolation:** Every request runs under the signed-in user's identity with PostgreSQL row-level security (RLS) enforced at the database layer.
 * **Infrastructure & sub-processors:** Application, database, AI minutes, and the built-in assistant (Hans) are hosted on **Infomaniak in Switzerland**. When you transcribe on your own computer or Android phone, the audio never goes online and only the text is saved; cloud transcription runs on **Deepgram's EU servers** under a DPA with zero AI model training, and original audio files are deleted within **24 hours**. Full IT brief: https://notizli.ch/security.
 
