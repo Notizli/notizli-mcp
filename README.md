@@ -24,7 +24,9 @@ In Claude, go to **Customize → Connectors → Add custom connector**:
 
 ---
 
-## Available MCP Tools (11 Tools · All `destructiveHint: false`)
+## Available MCP Tools (11 Tools: 7 read, 4 write)
+
+None can delete a meeting, transcript or audio file. `name_speaker` and `update_action_item` overwrite existing values, so they set `destructiveHint: true`.
 
 ### Read Tools (7)
 | Tool | Description |
